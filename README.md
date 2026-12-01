@@ -10,24 +10,25 @@ defend a strange food pairing in a single line under 200 characters.
 
 ## The line
 
-> Hot Cheetos crushed over vanilla ice cream: the heat melts the cream
-> into spicy pink lava, the crunch survives, and 47 tubs later I still
-> defend it at 3 a.m.
+> Banana and mayonnaise on white bread: the mayo turns the banana to
+> custard, the bread goes soft as cake, and 214 sandwiches later I
+> still never apologize.
 
-(157 characters.)
+(154 characters.)
 
 ## Why it works
 
-- **A weirder, fresher pairing:** fiery Hot Cheetos over cold vanilla ice
-  cream — a real viral combo, but far less familiar to a judge than
-  peanuts in Coke.
-- **Temperature and texture logic:** the heat melts the cream while the
-  crunch survives, so the combination earns its place instead of merely
-  listing ingredients.
-- **A vivid image:** "spicy pink lava" makes the reader see (and almost
+- **A weirder, fresher pairing:** banana and mayonnaise on white bread
+  — a real but rarely defended sandwich, far stranger to a judge than
+  peanuts in Coke or Hot Cheetos over ice cream.
+- **Texture logic:** the mayo turns the banana into custard while the
+  bread goes soft as cake, so the combination earns its place instead
+  of merely listing ingredients.
+- **A vivid image:** custard and cake make the reader see (and almost
   taste) the defense in one glance.
-- **A stubborn, specific record:** 47 tubs and a 3 a.m. defense give the
-  line a concrete anchor and a joke the judge has not read before.
+- **A stubborn, specific record:** 214 sandwiches and never one apology
+  give the line a concrete anchor and a joke the judge has not read
+  before.
 
 ## How it runs
 
