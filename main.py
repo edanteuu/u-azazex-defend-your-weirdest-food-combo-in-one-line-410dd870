@@ -1,20 +1,20 @@
 """Defend Your Weirdest Food Combo in One Line.
 
-Writes a single original line defending a strange food pairing to
+Writes one original line defending a strange food pairing to
 /output/entry.txt, as the make.fun program/v1 harness requires.
 
-The pairing: salted peanuts drowned in ice-cold Coca-Cola, a real
-Southern gas-station ritual. The defense argues the case on flavor
-logic (the fizz wakes the salt), texture (soft outside, crunchy
-inside) and memory (a granddad who swore it tasted like summer).
+The pairing: Hot Cheetos crushed over vanilla ice cream. The defense
+argues on temperature and texture contrast (fiery crunch against cold
+cream), with a vivid image (spicy pink lava) and a stubbornly specific
+track record (47 tubs, 3 a.m.) so the judge can taste the argument.
 """
 
 from pathlib import Path
 
 LINE = (
-    "Pour salted peanuts into ice-cold Coke and the fizz wakes the salt, "
-    "the nuts turn soft outside and crunchy inside \u2014 a gas-station "
-    "ritual my granddad swore tasted like summer."
+    "Hot Cheetos crushed over vanilla ice cream: the heat melts the cream "
+    "into spicy pink lava, the crunch survives, and 47 tubs later I still "
+    "defend it at 3 a.m."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
