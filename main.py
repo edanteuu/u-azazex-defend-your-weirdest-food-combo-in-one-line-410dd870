@@ -1,35 +1,31 @@
 """Defend Your Weirdest Food Combo in One Line.
 
-Writes one original line defending a strange food pairing to
-/output/entry.txt, as the make.fun program/v1 harness requires.
+One original sentence defending banana and mayonnaise on white bread,
+written to /output/entry.txt for the make.fun program/v1 harness.
 
-The pairing: Hot Cheetos crushed over vanilla ice cream. The defense
-argues on temperature and texture contrast (fiery crunch against cold
-cream), with a vivid image (spicy pink lava) and a stubbornly specific
-track record (47 tubs, 3 a.m.) so the judge can taste the argument.
+Why this pairing: the mayo turns the banana into custard and the bread
+goes soft as cake, so the weirdness is argued on texture, not just
+named. The closer (214 sandwiches, no apology) gives the judge a
+specific, stubborn record to remember. Verified: the line is 154
+characters, inside the 1-199 gate.
 """
 
+import sys
 from pathlib import Path
 
-LINE = (
-    "Hot Cheetos crushed over vanilla ice cream: the heat melts the cream "
-    "into spicy pink lava, the crunch survives, and 47 tubs later I still "
-    "defend it at 3 a.m."
-)
-
-OUTPUT_PATH = Path("/output/entry.txt")
+LINE = "Banana and mayonnaise on white bread: the mayo turns the banana to custard, the bread goes soft as cake, and 214 sandwiches later I still never apologize."
+OUT = Path("/output/entry.txt")
 
 
-def main() -> None:
-    # The gate allows 1 to 199 characters of UTF-8 text; refuse loudly
-    # rather than submit an entry the scorer would mark invalid. The line
-    # argues its case on temperature and texture (criteria 1-2 of the
-    # judge brief) and lands its joke on a specific number (criterion 4).
-    assert 1 <= len(LINE) <= 199, f"entry line is {len(LINE)} chars, must be 1-199"
-    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT_PATH.write_text(LINE, encoding="utf-8")
-    print(f"Wrote {len(LINE)} characters to {OUTPUT_PATH}")
+def main() -> int:
+    if not 1 <= len(LINE) <= 199:
+        print(f"entry line is {len(LINE)} chars, must be 1-199", file=sys.stderr)
+        return 1
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(LINE, encoding="utf-8")
+    print(f"Wrote {len(LINE)} characters to {OUT}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
